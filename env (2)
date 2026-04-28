@@ -1,0 +1,21 @@
+# Tuya credenciales
+TUYA_CLIENT_ID=ye3xc8p9m5y94vdwh7rh
+TUYA_CLIENT_SECRET=141ea702bcdc4a1ca0380e06c3a2e291
+TUYA_BASE_URL=https://openapi.tuyaus.com
+
+# Cerraduras (Device IDs)
+TUYA_DEVICE_ID_1=bf5de69tzudezezc
+# TUYA_DEVICE_ID_2=pendiente
+# TUYA_DEVICE_ID_3=pendiente
+
+# iCal URLs de Airbnb
+AIRBNB_ICAL_1=https://www.airbnb.com.sv/calendar/ical/1452163150523983821.ics?t=c5c7b18430304475824642750635940e
+# AIRBNB_ICAL_2=pendiente
+# AIRBNB_ICAL_3=pendiente
+
+# Email (para notificaciones de respaldo)
+SMTP_HOST=smtp.gmail.com
+SMTP_PORT=587
+SMTP_USER=tu@gmail.com
+SMTP_PASS=tu_app_password
+EMAIL_FROM=tu@gmail.com
